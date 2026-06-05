@@ -1,0 +1,25 @@
+{
+  "name": "conflictable-replicable-data-structures",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "(test -e dist && rm -r dist); tsgo",
+    "dev": "pnpm build && node dist/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.1",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "@typescript/native-preview": "7.0.0-dev.20260601.1"
+  }
+}
