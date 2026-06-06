@@ -4,9 +4,9 @@
   "description": "",
   "main": "dist/main.js",
   "scripts": {
-    "build": "(test -e dist && rm -r dist); tsgo",
-    "dev": "pnpm build && node dist/main.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node src/main.ts",
+    "test": "node --test",
+    "check": "tsgo --noEmit"
   },
   "keywords": [],
   "author": "",
@@ -21,5 +21,8 @@
   "type": "module",
   "dependencies": {
     "@typescript/native-preview": "7.0.0-dev.20260601.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
   }
 }

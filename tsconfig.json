@@ -1,9 +1,12 @@
 {
     "compilerOptions": {
         "target": "ES2025",
-        "module": "ESNext",
-        "moduleResolution": "bundler",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "allowImportingTsExtensions": true,
+        "noEmit": true,
         "lib": ["ESNext", "DOM"],
+        "types": ["node"],
         "strict": true,
         "noUncheckedIndexedAccess": true,
         "noImplicitReturns": true,
